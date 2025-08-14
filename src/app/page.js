@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { profiles } from "@/api/profiles/data"; // Using @ alias for cleaner imports
+import { profiles } from "../../api/profiles/data";
 
 export default function ProfilesPage() {
   return (
